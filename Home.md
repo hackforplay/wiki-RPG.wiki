@@ -6,9 +6,9 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 ## アセット一覧
 
 - モンスター
+  - [Bat](https://github.com/hackforplay/wiki-RPG/wiki/Bat) コウモリ
   - slime
   - insect
-  - bat
   - dragon
 - アイテム
   - downstair
