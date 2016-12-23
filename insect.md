@@ -6,7 +6,7 @@
   - 倒れたとき、スコアが１増える
 - 使い方:いつでも使える
 - コード:
-```
+```javascript
 Assets.insect().then((self) => {
 	self.hp = 2;
 	self.atk = 1;
