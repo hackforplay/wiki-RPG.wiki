@@ -7,38 +7,38 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 
 - モンスター
   - [コウモリ](https://github.com/hackforplay/wiki-RPG/wiki/コウモリ)
-  - [dragon](https://github.com/hackforplay/wiki-RPG/wiki/dragon) ドラゴン
-  - [insect](https://github.com/hackforplay/wiki-RPG/wiki/insect) イモムシ
-  - [minotaur](https://github.com/hackforplay/wiki-RPG/wiki/minotaur) ミノタウルス
-  - [ouroboros](https://github.com/hackforplay/wiki-RPG/wiki/ouroboros) ウロボロス
-  - [slime](https://github.com/hackforplay/wiki-RPG/wiki/slime) スライム
+  - [ドラゴン](https://github.com/hackforplay/wiki-RPG/wiki/ドラゴン)
+  - [イモムシ](https://github.com/hackforplay/wiki-RPG/wiki/イモムシ)
+  - [ミノタウルス](https://github.com/hackforplay/wiki-RPG/wiki/ミノタウルス)
+  - [ウロボロス](https://github.com/hackforplay/wiki-RPG/wiki/ウロボロス)
+  - [スライム](https://github.com/hackforplay/wiki-RPG/wiki/スライム)
 - アイテム
-  - [bomb](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 時限爆弾
-  - [box](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 宝箱
-  - [boy](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 男の子
-  - [castle](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 城
-  - [claywall](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 喋る壁
-  - [coin](https://github.com/hackforplay/wiki-RPG/wiki/Bat) コイン
-  - [colorful](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 色付きハート
-  - [diamond](https://github.com/hackforplay/wiki-RPG/wiki/Bat) ダイヤモンド
-  - [downstair](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 下り階段
-  - [flower](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 花
-  - [flowershop](https://github.com/hackforplay/wiki-RPG/wiki/Bat) お花屋さん
-  - [hardbox](https://github.com/hackforplay/wiki-RPG/wiki/Bat) スコアで開く宝箱
-  - [heart](https://github.com/hackforplay/wiki-RPG/wiki/Bat) ハート
-  - [key](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 鍵
-  - [magic](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 魔法陣
-  - [pot](https://github.com/hackforplay/wiki-RPG/wiki/Bat) ツボ
-  - [rock](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 爆弾岩
-  - [roulette](https://github.com/hackforplay/wiki-RPG/wiki/Bat) ルーレット
-  - [skull](https://github.com/hackforplay/wiki-RPG/wiki/Bat) ドクロ
-  - [star](https://github.com/hackforplay/wiki-RPG/wiki/Bat) スター
-  - [stonewall](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 透明な壁
-  - [trap](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 罠
-  - [tree](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 木
-  - [upstair](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 上り階段
-  - [warp](https://github.com/hackforplay/wiki-RPG/wiki/Bat) ワープ
-  - [woman](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 女の人
+  - [時限爆弾](https://github.com/hackforplay/wiki-RPG/wiki/時限爆弾)
+  - [宝箱](https://github.com/hackforplay/wiki-RPG/wiki/宝箱)
+  - [男の子](https://github.com/hackforplay/wiki-RPG/wiki/男の子)
+  - [城](https://github.com/hackforplay/wiki-RPG/wiki/城)
+  - [喋る壁](https://github.com/hackforplay/wiki-RPG/wiki/喋る壁)
+  - [コイン](https://github.com/hackforplay/wiki-RPG/wiki/コイン)
+  - [色付きハート](https://github.com/hackforplay/wiki-RPG/wiki/色付きハート)
+  - [ダイヤモンド](https://github.com/hackforplay/wiki-RPG/wiki/ダイヤモンド)
+  - [下り階段](https://github.com/hackforplay/wiki-RPG/wiki/下り階段)
+  - [花](https://github.com/hackforplay/wiki-RPG/wiki/花)
+  - [お花屋さん](https://github.com/hackforplay/wiki-RPG/wiki/お花屋さん)
+  - [スコアで開く宝箱](https://github.com/hackforplay/wiki-RPG/wiki/スコアで開く宝箱)
+  - [ハート](https://github.com/hackforplay/wiki-RPG/wiki/ハート)
+  - [鍵](https://github.com/hackforplay/wiki-RPG/wiki/鍵)
+  - [魔法陣](https://github.com/hackforplay/wiki-RPG/wiki/魔法陣)
+  - [ツボ](https://github.com/hackforplay/wiki-RPG/wiki/ツボ)
+  - [爆弾岩](https://github.com/hackforplay/wiki-RPG/wiki/爆弾岩)
+  - [ルーレット](https://github.com/hackforplay/wiki-RPG/wiki/ルーレット)
+  - [ドクロ](https://github.com/hackforplay/wiki-RPG/wiki/ドクロ)
+  - [スター](https://github.com/hackforplay/wiki-RPG/wiki/スター)
+  - [透明な壁](https://github.com/hackforplay/wiki-RPG/wiki/透明な壁)
+  - [罠](https://github.com/hackforplay/wiki-RPG/wiki/罠)
+  - [木](https://github.com/hackforplay/wiki-RPG/wiki/木)
+  - [上り階段](https://github.com/hackforplay/wiki-RPG/wiki/上り階段)
+  - [ワープ](https://github.com/hackforplay/wiki-RPG/wiki/ワープ)
+  - [女の人](https://github.com/hackforplay/wiki-RPG/wiki/女の人)
 - イベント
   - [onbecomeidle](https://github.com/hackforplay/wiki-RPG/wiki/onbecomeidle)
   - [onbecomewalk](https://github.com/hackforplay/wiki-RPG/wiki/onbecomewalk)
