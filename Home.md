@@ -9,6 +9,8 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [bat](https://github.com/hackforplay/wiki-RPG/wiki/bat) コウモリ
   - [dragon](https://github.com/hackforplay/wiki-RPG/wiki/dragon) ドラゴン
   - [insect](https://github.com/hackforplay/wiki-RPG/wiki/insect) イモムシ
+  - [minotaur](https://github.com/hackforplay/wiki-RPG/wiki/minotaur) ミノタウルス
+  - [ouroboros](https://github.com/hackforplay/wiki-RPG/wiki/ouroboros) ウロボロス
   - [slime](https://github.com/hackforplay/wiki-RPG/wiki/slime) スライム
 - アイテム
   - [bomb](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 時限爆弾
