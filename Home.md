@@ -6,7 +6,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 ## アセット一覧
 
 - モンスター
-  - [bat](https://github.com/hackforplay/wiki-RPG/wiki/bat) コウモリ
+  - [コウモリ](https://github.com/hackforplay/wiki-RPG/wiki/コウモリ)
   - [dragon](https://github.com/hackforplay/wiki-RPG/wiki/dragon) ドラゴン
   - [insect](https://github.com/hackforplay/wiki-RPG/wiki/insect) イモムシ
   - [minotaur](https://github.com/hackforplay/wiki-RPG/wiki/minotaur) ミノタウルス
