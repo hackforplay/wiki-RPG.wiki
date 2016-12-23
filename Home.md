@@ -63,6 +63,8 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [ログ消去](https://github.com/hackforplay/wiki-RPG/wiki/ログ消去)
   - [プレイ中か](https://github.com/hackforplay/wiki-RPG/wiki/プレイ中か)
   - [プレイヤー](https://github.com/hackforplay/wiki-RPG/wiki/プレイヤー)
+- スキル
+  - [ビーム](https://github.com/hackforplay/wiki-RPG/wiki/ビーム)
 
 - - -
 
