@@ -38,29 +38,30 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [warp](https://github.com/hackforplay/wiki-RPG/wiki/Bat) ワープ
   - [woman](https://github.com/hackforplay/wiki-RPG/wiki/Bat) 女の人
 - イベント
-  - onbecomeidle
-  - onbecomewalk
-  - onbecomeattack
-  - onbecomedead
-  - onattacked
-  - ontriggerenter
-  - oncollided
-  - onhpchange
-  - onscorechange
-  - ongameclear
-  - ongameover
+  - [onbecomeidle](https://github.com/hackforplay/wiki-RPG/wiki/onbecomeidle)
+  - [onbecomewalk](https://github.com/hackforplay/wiki-RPG/wiki/onbecomewalk)
+  - [onbecomeattack](https://github.com/hackforplay/wiki-RPG/wiki/onbecomeattack)
+  - [onbecomedead](https://github.com/hackforplay/wiki-RPG/wiki/onbecomedead)
+  - [onattacked](https://github.com/hackforplay/wiki-RPG/wiki/onattacked)
+  - [ontriggerenter](https://github.com/hackforplay/wiki-RPG/wiki/ontriggerenter)
+  - [oncollided](https://github.com/hackforplay/wiki-RPG/wiki/oncollided)
+  - [onhpchange](https://github.com/hackforplay/wiki-RPG/wiki/onhpchange)
+  - [onscorechange](https://github.com/hackforplay/wiki-RPG/wiki/onscorechange)
+  - [ongameclear](https://github.com/hackforplay/wiki-RPG/wiki/ongameclear)
+  - [ongameover](https://github.com/hackforplay/wiki-RPG/wiki/ongameover)
 - Hackドット
-  - Hacklog
-  - Hackscore
-  - Hackgameclear
-  - Hackgameover
-  - HackAttack
-  - HackchangeMap
-  - HackclearLog
-  - HackisPlaying
-  - Hackplayer
-  - Hackmaps
-  - Hackmaps
+  - [Hacklog](https://github.com/hackforplay/wiki-RPG/wiki/Hacklog)
+  - [Hackscore](https://github.com/hackforplay/wiki-RPG/wiki/Hackscore)
+  - [Hackgameclear](https://github.com/hackforplay/wiki-RPG/wiki/Hackgameclear)
+  - [Hackgameover](https://github.com/hackforplay/wiki-RPG/wiki/Hackgameover)
+  - [HackAttack](https://github.com/hackforplay/wiki-RPG/wiki/HackAttack)
+  - [HackchangeMap](https://github.com/hackforplay/wiki-RPG/wiki/HackchangeMap)
+  - [HackclearLog](https://github.com/hackforplay/wiki-RPG/wiki/HackclearLog)
+  - [HackisPlaying](https://github.com/hackforplay/wiki-RPG/wiki/HackisPlaying)
+  - [Hackplayer](https://github.com/hackforplay/wiki-RPG/wiki/Hackplayer)
+  - [Hackmaps](https://github.com/hackforplay/wiki-RPG/wiki/Hackmaps)
+
+
 
 
 
