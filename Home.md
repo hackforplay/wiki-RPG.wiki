@@ -5,7 +5,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 
 ## アセット一覧
 
-- モンスター [テンプレート](https://github.com/hackforplay/wiki-RPG/wiki/template-monster)
+- モンスター
   - [bat](https://github.com/hackforplay/wiki-RPG/wiki/bat) コウモリ
   - [dragon](https://github.com/hackforplay/wiki-RPG/wiki/dragon) ドラゴン
   - [insect](https://github.com/hackforplay/wiki-RPG/wiki/insect) イモムシ
@@ -61,8 +61,9 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [Hackplayer](https://github.com/hackforplay/wiki-RPG/wiki/Hackplayer)
   - [Hackmaps](https://github.com/hackforplay/wiki-RPG/wiki/Hackmaps)
 
+- - -
 
-
+[テンプレート](https://github.com/hackforplay/wiki-RPG/wiki/template-monster)
 
 
  
