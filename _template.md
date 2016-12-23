@@ -6,7 +6,7 @@
   - 動き方　２
 - 使い方:
 - コード:
-```
+```javascript
 // JavaScript
 ```
 
