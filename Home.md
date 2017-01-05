@@ -41,6 +41,8 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [マップ](https://github.com/hackforplay/wiki-RPG/wiki/マップ)
   - [下り階段](https://github.com/hackforplay/wiki-RPG/wiki/下り階段)
   - [上り階段](https://github.com/hackforplay/wiki-RPG/wiki/上り階段)
+  - [歩く](https://github.com/hackforplay/wiki-RPG/wiki/歩く)
+  - [攻撃する](https://github.com/hackforplay/wiki-RPG/wiki/攻撃する)
 - イベント
   - [止まったとき](https://github.com/hackforplay/wiki-RPG/wiki/止まったとき)
   - [歩くとき](https://github.com/hackforplay/wiki-RPG/wiki/歩くとき)
