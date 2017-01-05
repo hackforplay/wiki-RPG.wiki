@@ -3,11 +3,17 @@
 Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明をするページです。
 
 
-## アセット一覧
+## メンバー
 
 - プロパティ
   - [体力](https://github.com/hackforplay/wiki-RPG/wiki/体力)
   - [攻撃力](https://github.com/hackforplay/wiki-RPG/wiki/攻撃力)
+- メソッド
+  - [歩く](https://github.com/hackforplay/wiki-RPG/wiki/歩く)
+  - [攻撃する](https://github.com/hackforplay/wiki-RPG/wiki/攻撃する)
+
+## アセット
+
 - モンスター
   - [コウモリ](https://github.com/hackforplay/wiki-RPG/wiki/コウモリ)
   - [ドラゴン](https://github.com/hackforplay/wiki-RPG/wiki/ドラゴン)
@@ -40,12 +46,11 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [木](https://github.com/hackforplay/wiki-RPG/wiki/木)
   - [ワープゾーン](https://github.com/hackforplay/wiki-RPG/wiki/ワープゾーン)
   - [女の人](https://github.com/hackforplay/wiki-RPG/wiki/女の人)
-- その他
+- マップ関連
   - [マップ](https://github.com/hackforplay/wiki-RPG/wiki/マップ)
+  - [マップチップ](https://github.com/hackforplay/wiki-RPG/wiki/マップチップ)
   - [下り階段](https://github.com/hackforplay/wiki-RPG/wiki/下り階段)
   - [上り階段](https://github.com/hackforplay/wiki-RPG/wiki/上り階段)
-  - [歩く](https://github.com/hackforplay/wiki-RPG/wiki/歩く)
-  - [攻撃する](https://github.com/hackforplay/wiki-RPG/wiki/攻撃する)
 - イベント
   - [止まったとき](https://github.com/hackforplay/wiki-RPG/wiki/止まったとき)
   - [歩くとき](https://github.com/hackforplay/wiki-RPG/wiki/歩くとき)
