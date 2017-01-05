@@ -68,7 +68,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 
 - - -
 
-[テンプレート](https://github.com/hackforplay/wiki-RPG/wiki/template-monster)
+[テンプレート](https://github.com/hackforplay/wiki-RPG/wiki/_template)
 
 
  
