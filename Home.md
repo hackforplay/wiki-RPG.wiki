@@ -12,6 +12,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [歩く](https://github.com/hackforplay/wiki-RPG/wiki/歩く)
   - [攻撃する](https://github.com/hackforplay/wiki-RPG/wiki/攻撃する)
 
+
 ## アセット
 
 - モンスター
@@ -76,7 +77,6 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 - スキル
   - [ビーム](https://github.com/hackforplay/wiki-RPG/wiki/ビーム)
 
-- - -
 
 ## その他
 
