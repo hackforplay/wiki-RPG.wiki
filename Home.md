@@ -78,7 +78,11 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 
 - - -
 
-[テンプレート](https://github.com/hackforplay/wiki-RPG/wiki/_template)
+## その他
+
+- [ファイルを分割する](https://github.com/hackforplay/wiki-RPG/wiki/ファイルを分割する)
+- [コードの行数を減らす](https://github.com/hackforplay/wiki-RPG/wiki/コードの行数を減らす)
+- このWikiの [テンプレート](https://github.com/hackforplay/wiki-RPG/wiki/テンプレート)
 
 
  
