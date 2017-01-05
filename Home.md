@@ -6,8 +6,8 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 ## アセット一覧
 
 - プロパティ
-  - [hp](https://github.com/hackforplay/wiki-RPG/wiki/hp)
-  - [atk](https://github.com/hackforplay/wiki-RPG/wiki/atk)
+  - [体力](https://github.com/hackforplay/wiki-RPG/wiki/体力)
+  - [攻撃力](https://github.com/hackforplay/wiki-RPG/wiki/攻撃力)
 - モンスター
   - [コウモリ](https://github.com/hackforplay/wiki-RPG/wiki/コウモリ)
   - [ドラゴン](https://github.com/hackforplay/wiki-RPG/wiki/ドラゴン)
