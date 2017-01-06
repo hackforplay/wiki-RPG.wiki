@@ -12,10 +12,14 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [見た目](https://github.com/hackforplay/wiki-RPG/wiki/見た目)
   - [色](https://github.com/hackforplay/wiki-RPG/wiki/色)
   - [タグ](https://github.com/hackforplay/wiki-RPG/wiki/タグ)
+  - [向き](https://github.com/hackforplay/wiki-RPG/wiki/向き)
+  - [向きベクトル](https://github.com/hackforplay/wiki-RPG/wiki/向きベクトル)
 - メソッド
   - [歩く](https://github.com/hackforplay/wiki-RPG/wiki/歩く)
   - [攻撃する](https://github.com/hackforplay/wiki-RPG/wiki/攻撃する)
   - [ショット](https://github.com/hackforplay/wiki-RPG/wiki/ショット)
+  - [移動](https://github.com/hackforplay/wiki-RPG/wiki/移動)
+  - [マップ移動](https://github.com/hackforplay/wiki-RPG/wiki/マップ移動)
 
 
 ## アセット
