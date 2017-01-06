@@ -38,7 +38,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [ふしぎなかぎ](https://github.com/hackforplay/wiki-RPG/wiki/ふしぎなかぎ)
   - [スコアで光るまほうじん](https://github.com/hackforplay/wiki-RPG/wiki/スコアで光るまほうじん)
   - [ふしぎなツボ](https://github.com/hackforplay/wiki-RPG/wiki/ふしぎなツボ)
-  - [爆弾岩](https://github.com/hackforplay/wiki-RPG/wiki/爆弾岩)
+  - [バクダンいわ](https://github.com/hackforplay/wiki-RPG/wiki/バクダンいわ)
   - [ルーレット](https://github.com/hackforplay/wiki-RPG/wiki/ルーレット)
   - [タタリ](https://github.com/hackforplay/wiki-RPG/wiki/タタリ)
   - [スター](https://github.com/hackforplay/wiki-RPG/wiki/スター)
