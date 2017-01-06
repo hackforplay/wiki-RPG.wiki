@@ -9,6 +9,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
 - プロパティ
   - [体力](https://github.com/hackforplay/wiki-RPG/wiki/体力)
   - [攻撃力](https://github.com/hackforplay/wiki-RPG/wiki/攻撃力)
+  - [見た目](https://github.com/hackforplay/wiki-RPG/wiki/見た目)
 - メソッド
   - [歩く](https://github.com/hackforplay/wiki-RPG/wiki/歩く)
   - [攻撃する](https://github.com/hackforplay/wiki-RPG/wiki/攻撃する)
