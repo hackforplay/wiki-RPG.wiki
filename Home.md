@@ -47,6 +47,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [木](https://github.com/hackforplay/wiki-RPG/wiki/木)
   - [ワープゾーン](https://github.com/hackforplay/wiki-RPG/wiki/ワープゾーン)
   - [女の人](https://github.com/hackforplay/wiki-RPG/wiki/女の人)
+  - [爆炎](https://github.com/hackforplay/wiki-RPG/wiki/爆炎)
 - マップ関連
   - [マップ](https://github.com/hackforplay/wiki-RPG/wiki/マップ)
   - [マップチップ](https://github.com/hackforplay/wiki-RPG/wiki/マップチップ)
