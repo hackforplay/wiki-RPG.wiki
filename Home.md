@@ -2,6 +2,7 @@
 
 Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明をするページです。
 
+- [プログラミングの基本](https://github.com/hackforplay/wiki-RPG/wiki/プログラミングの基本)
 
 ## メンバー
 
