@@ -59,7 +59,7 @@ Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明を
   - [攻撃するとき](https://github.com/hackforplay/wiki-RPG/wiki/攻撃するとき)
   - [倒れたとき](https://github.com/hackforplay/wiki-RPG/wiki/倒れたとき)
   - [攻撃されたとき](https://github.com/hackforplay/wiki-RPG/wiki/攻撃されたとき)
-  - [重なったとき](https://github.com/hackforplay/wiki-RPG/wiki/重なったとき)
+  - [触れたとき](https://github.com/hackforplay/wiki-RPG/wiki/触れたとき)
   - [ぶつかったとき](https://github.com/hackforplay/wiki-RPG/wiki/ぶつかったとき)
   - [HPが変わったとき](https://github.com/hackforplay/wiki-RPG/wiki/HPが変わったとき)
   - [スコアが変わったとき](https://github.com/hackforplay/wiki-RPG/wiki/スコアが変わったとき)
