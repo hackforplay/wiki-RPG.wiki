@@ -1,3 +1,8 @@
+この wiki は <https://github.com/Feeles/RPG/wiki> に移動しました  
+2017/2/3 からは更新されていないので、情報が古い恐れがあります 😣
+
+- - -
+
 # HackforPlay RPGキット Wiki
 
 Feeles（あたらしいHackforPlay）で動くRPGキットの詳しい説明をするページです。
